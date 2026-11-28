@@ -1,0 +1,2 @@
+$ curl -s -X PUT "http://127.0.0.1:5001/customer/auth/review/1?review=Excellent%20book%2C%20a%20classic%20of%20African%20literature" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWVkIiwiZGF0YSI6InNlY3JldDEyMyIsImlhdCI6MTc5NTg0NzYyNSwiZXhwIjoxNzk1ODUxMjI1fQ.LzJCO9YBJv1uH3_WngSMGxsC4Q8kwmOmI05FJxckoVo"
+{"message":"The review for the book with ISBN 1 has been added/updated.","reviews":{"ahmed":"Excellent book, a classic of African literature"}}

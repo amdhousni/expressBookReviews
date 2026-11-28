@@ -1,0 +1,7 @@
+$ curl -s https://api.github.com/repos/amdhousni/expressBookReviews | jq "{full_name, fork, parent: .parent.full_name, source: .source.full_name}"
+{
+  "full_name": "amdhousni/expressBookReviews",
+  "fork": true,
+  "parent": "ibm-developer-skills-network/expressBookReviews",
+  "source": "ibm-developer-skills-network/expressBookReviews"
+}

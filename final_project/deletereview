@@ -1,0 +1,2 @@
+$ curl -s -X DELETE "http://127.0.0.1:5001/customer/auth/review/1" -H "Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImFobWVkIiwiZGF0YSI6InNlY3JldDEyMyIsImlhdCI6MTc5NTg0NzYyNSwiZXhwIjoxNzk1ODUxMjI1fQ.LzJCO9YBJv1uH3_WngSMGxsC4Q8kwmOmI05FJxckoVo"
+{"message":"Reviews for the ISBN 1 posted by the user ahmed deleted.","reviews":{}}
